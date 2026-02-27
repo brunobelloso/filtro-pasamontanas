@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.mp4
+*.avi
+output/
+.DS_Store
+*.task
+*.tflite
+.claude/
